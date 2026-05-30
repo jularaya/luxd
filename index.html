@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lux Dental — Clínica Dental de Lujo · Santiago Centro</title>
+<meta name="description" content="Clínica dental en Santiago Centro. Implantes, prótesis fijas, diseño de sonrisa, ortodoncia, armonización orofacial y joyería dental. Atendemos Fonasa. Evaluación gratuita." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  section[id]{ scroll-margin-top:84px; }
+</style>
+</head>
+<body>
+
+<!-- master logo mark (defs + symbol reused via <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3dea3" />
+      <stop offset="0.45" stop-color="#dcbd78" />
+      <stop offset="0.5" stop-color="#c9a24b" />
+      <stop offset="1" stop-color="#8f6b2c" />
+    </linearGradient>
+    <g id="luxmark-shape">
+      <path class="tooth" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linejoin="round" d="M50 9 C38 9 30 5 21 9 C11 14 9 25 11 37 C13 49 17 56 19 69 C21 81 22 92 30 92 C37 92 38 80 42 70 C45 62 48 59 50 59 C52 59 55 62 58 70 C62 80 63 92 70 92 C78 92 79 81 81 69 C83 56 87 49 89 37 C91 25 89 14 79 9 C70 5 62 9 50 9 Z" />
+      <path class="spark" fill="url(#goldGrad)" d="M40 24 L45 39 L60 44 L45 49 L40 64 L35 49 L20 44 L35 39 Z" />
+    </g>
+  </defs>
+</svg>
+
+<!-- grain + preloader -->
+<div class="grain"></div>
+<div class="preload" id="preload">
+  <svg class="logo-mark" viewBox="0 0 100 100"><use href="#luxmark-shape"></use></svg>
+  <div class="pbar"><i></i></div>
+  <div class="pw">Lux Dental</div>
+</div>
+
+<!-- floating whatsapp -->
+<a class="wa-float" href="https://wa.me/56947881666?text=Hola%2C+quiero+agendar+una+evaluaci%C3%B3n+gratuita+en+Lux+Dental." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.7.8-2.7-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2c0 1.3.9 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2Z"/></svg>
+  <span>Escríbenos</span>
+</a>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Lux Dental inicio">
+    <svg class="logo-mark" viewBox="0 0 100 100"><use href="#luxmark-shape"></use></svg>
+    <span class="logo-word"><span class="lux">LUX</span><span class="dental">DENTAL</span></span>
+  </a>
+  <div class="nav-links" id="navlinks">
+    <a href="#especialidades">Especialidades</a>
+    <a href="#armonizacion">Armonización</a>
+    <a href="#clinica">La Clínica</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#testimonios">Reseñas</a>
+    <a href="#ubicacion">Contacto</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-gold" href="https://wa.me/56947881666?text=Hola%2C+quiero+agendar+una+evaluaci%C3%B3n+gratuita+en+Lux+Dental." target="_blank" rel="noopener">Agendar</a>
+    <div class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top" data-screen-label="Hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/img/implant-poster.jpg">
+    <source src="assets/video/implant.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-veil"></div>
+  <div class="hero-inner wrap">
+    <span class="eyebrow reveal">Clínica Dental · Santiago Centro</span>
+    <h1 class="display reveal d1" id="hero-h1">Transformamos vidas a través de tu <em class="gold-text serif-it">sonrisa</em></h1>
+    <p class="lead reveal d2">Más que una clínica, somos <strong style="color:var(--ink);font-weight:400">dentistas por vocación.</strong> Unimos calidez humana y tecnología de precisión para devolverte la seguridad de sonreír.</p>
+    <div class="hero-cta reveal d3">
+      <a class="btn btn-gold btn-lg" href="https://wa.me/56947881666?text=Hola%2C+quiero+agendar+una+evaluaci%C3%B3n+gratuita+en+Lux+Dental." target="_blank" rel="noopener">
+        Agendar evaluación gratuita
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn-ghost btn-lg" href="#especialidades">Ver especialidades</a>
+    </div>
+  </div>
+  <div class="hero-aside">
+    <div class="rating"><span class="stars">★★★★★</span></div>
+    <div class="mono muted">5.0 EN GOOGLE · 64 RESEÑAS</div>
+  </div>
+</header>
+
+<!-- ============ STATS / TRUST ============ -->
+<section aria-label="Confianza">
+  <div class="stats">
+    <div class="stat reveal"><div class="num" data-count="5.0">0</div><div class="lab">Valoración Google</div></div>
+    <div class="stat reveal d1"><div class="num" data-count="64" data-suffix="">0</div><div class="lab">Reseñas verificadas</div></div>
+    <div class="stat reveal d2"><div class="num" style="font-family:var(--serif)">Gratis</div><div class="lab">Evaluación inicial</div></div>
+    <div class="stat reveal d3"><div class="num" style="font-family:var(--serif)">Fonasa</div><div class="lab">Convenio activo</div></div>
+  </div>
+</section>
+
+<!-- ============ ENFOQUE ============ -->
+<section class="enfoque pad-y" data-screen-label="Enfoque">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow reveal">Nuestra vocación</span>
+      <blockquote class="reveal d1">Cuidamos sonrisas con <em>pasión y dedicación.</em> Para nosotros, la odontología es devolver confianza y alegría a cada paciente.</blockquote>
+      <p class="lead reveal d2">Con empatía y experiencia, transformamos sonrisas en historias de felicidad. Tu bienestar dental es nuestra mayor motivación — porque una sonrisa sana cambia vidas.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn btn-ghost" href="#equipo">Conoce al equipo</a>
+      </div>
+    </div>
+    <div class="reveal d2">
+      <div class="frame" style="aspect-ratio:4/5">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <img src="https://luxdental.cl/wp-content/uploads/2026/01/Luxdental-clinica-25-e1770651391168.jpg" alt="Clínica Lux Dental en Santiago Centro" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3D IMPLANT (pinned) ============ -->
+<section class="scene-sec" id="scene-sec" style="height:380vh" data-screen-label="Implante 3D">
+  <div class="scene-pin">
+    <div class="scene-glow"></div>
+    <canvas id="implant-canvas"></canvas>
+    <div class="scene-scrim"></div>
+    <div class="scene-copy">
+      <div class="scene-head">
+        <span class="eyebrow">Implantes Dentales</span>
+        <h2 class="h-lg gold-text">Una raíz nueva,<br />una sonrisa para siempre</h2>
+      </div>
+      <div class="scene-steps">
+        <div class="step-track">
+          <div class="step active">
+            <div class="step-no">01 — FIJACIÓN</div>
+            <h3>Tornillo de titanio</h3>
+            <p>Un implante de titanio biocompatible se integra al hueso (oseointegración), reemplazando la raíz natural con estabilidad de por vida.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">02 — CONEXIÓN</div>
+            <h3>Pilar protésico</h3>
+            <p>Sobre el implante se ajusta el pilar: el puente preciso entre la raíz artificial y tu nueva pieza dental.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">03 — RESULTADO</div>
+            <h3>Corona de cerámica</h3>
+            <p>Coronamos con una pieza de cerámica diseñada a medida — color, forma y brillo indistinguibles de un diente natural.</p>
+          </div>
+          <div class="step-progress"><i class="on"></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPECIALIDADES ============ -->
+<section class="pad-y" id="especialidades" data-screen-label="Especialidades">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Nuestras especialidades</span>
+      <h2 class="h-lg">Todo lo que tu sonrisa necesita,<br /><span class="gold-text serif-it">bajo un mismo techo.</span></h2>
+    </div>
+    <div class="spec-grid">
+
+      <article class="card wide reveal" data-tilt>
+        <div class="card-body">
+          <div class="ix">01 — Implantología</div>
+          <h3>Implantes Dentales</h3>
+          <p>Recuperamos piezas perdidas con implantes de titanio y rehabilitación completa. Soluciones para cada caso, desde una pieza hasta la boca completa.</p>
+          <div class="tags">
+            <span class="tag">All-on-4 / All-on-X</span>
+            <span class="tag">Prótesis híbrida</span>
+            <span class="tag">Sobredentaduras</span>
+            <span class="tag">Elevación de seno</span>
+            <span class="tag">Regeneración ósea (ROG)</span>
+          </div>
+        </div>
+        <div class="card-media">
+          <img src="https://luxdental.cl/wp-content/uploads/2026/01/implante-1.webp" alt="Caso real de implante dental" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="card reveal d1" data-tilt>
+        <div class="card-media">
+          <span class="ix">02</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2025/07/Carillas-Raul-2.jpg" alt="Diseño de sonrisa con carillas" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Diseño de Sonrisa</h3>
+          <p>Carillas de resina y porcelana para diseñar tu sonrisa con armonía y naturalidad.</p>
+          <div class="tags"><span class="tag">Carillas de porcelana</span><span class="tag">Carillas de resina</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal d2" data-tilt>
+        <div class="card-media">
+          <span class="ix">03</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2024/03/protesis-total-2.jpg" alt="Prótesis dental" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Prótesis Dental</h3>
+          <p>Prótesis flexibles, acrílicas y metálicas. Devolvemos función y estética con beneficio Fonasa.</p>
+          <div class="tags"><span class="tag">Valplast flexible</span><span class="tag">Acrílicas · Metálicas</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal d1" data-tilt>
+        <div class="card-media">
+          <span class="ix">04</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2024/07/braces.jpg" alt="Ortodoncia con brackets" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Ortodoncia</h3>
+          <p>Alineamos tu mordida con brackets metálicos o estéticos cerámicos para una sonrisa equilibrada.</p>
+          <div class="tags"><span class="tag">Brackets metálicos</span><span class="tag">Cerámicos</span><span class="tag">Invisalign · pronto</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal d2" data-tilt>
+        <div class="card-media">
+          <span class="ix">05</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2025/07/hibrida-zirconio.png" alt="Corona y prótesis fija de zirconio" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Corona &amp; Prótesis Fija</h3>
+          <p>Coronas, puentes e incrustaciones que restauran piezas dañadas con precisión digital.</p>
+          <div class="tags"><span class="tag">Coronas de zirconio</span><span class="tag">Puentes</span><span class="tag">Incrustaciones</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal d3" data-tilt>
+        <div class="card-media">
+          <span class="ix">06</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2024/07/be4baa6949704f8691067cd6e8cc1e24.jpg" alt="Blanqueamiento dental" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Blanqueamiento</h3>
+          <p>Aclaramos el tono de tus dientes de forma segura para una sonrisa luminosa.</p>
+          <div class="tags"><span class="tag">En clínica</span><span class="tag">Tono natural</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal d1" data-tilt>
+        <div class="card-media">
+          <span class="ix">07</span>
+          <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <img src="https://luxdental.cl/wp-content/uploads/2025/05/mariposa-kristell-2.jpg" alt="Joyería dental con cristales" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3>Joyería Dental</h3>
+          <p>Cristales Swarovski &amp; Preciosa, grillz y figuras de oro 18k. El lujo que distingue tu sonrisa.</p>
+          <div class="tags"><span class="tag">Cristales Swarovski</span><span class="tag">Oro 18k</span><span class="tag">Grillz · Twinkles</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLÍNICA (video loop) ============ -->
+<section class="clinic-sec" id="clinica" data-screen-label="La Clínica">
+  <video class="clinic-video" id="lobby-video" autoplay muted loop playsinline preload="auto" poster="assets/img/lobby-poster.jpg">
+    <source src="assets/video/lobby.mp4" type="video/mp4" />
+  </video>
+  <div class="clinic-veil"></div>
+  <div class="clinic-copy">
+    <span class="eyebrow">La experiencia Lux</span>
+    <h2 class="h-xl">Una clínica a la <span class="gold-text serif-it">altura</span> de tu sonrisa</h2>
+    <p class="lead">En pleno corazón de Santiago, un espacio diseñado para que cada visita se sienta como debe ser: cálida, premium y sin presiones.</p>
+  </div>
+  <div class="clinic-meta">
+    <div class="row"><div class="k">Ubicación</div><div class="v">Huérfanos 1373, of. 908<br />Santiago Centro</div></div>
+    <div class="row"><div class="k">Metro</div><div class="v">A pasos de Santa Ana<br />y Estación Moneda</div></div>
+    <div class="row"><div class="k">Ambiente</div><div class="v">Tecnología digital<br />y atención cercana</div></div>
+  </div>
+</section>
+
+<!-- ============ ARMONIZACIÓN OROFACIAL ============ -->
+<section class="armo pad-y" id="armonizacion" data-screen-label="Armonización Orofacial">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <div class="frame" style="aspect-ratio:4/5">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <img src="https://luxdental.cl/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-07-at-18.08.08.jpeg" alt="Armonización orofacial y estética facial en Lux Dental" loading="lazy" />
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow reveal">Armonización Orofacial</span>
+      <h2 class="h-lg reveal d1">Estética facial que <span class="gold-text serif-it">realza</span> tu sonrisa</h2>
+      <p class="lead reveal d2">Tratamientos faciales mínimamente invasivos para equilibrar tus rasgos y potenciar tu naturalidad, de la mano de la <strong style="color:var(--ink);font-weight:400">Dra. Valentina Zamorano.</strong></p>
+      <div class="pill-list reveal d3">
+        <span class="pill">Relleno y perfilado de labios</span>
+        <span class="pill">Korean &amp; Russian Lips</span>
+        <span class="pill">Toxina botulínica · Botox</span>
+        <span class="pill">Rinomodelación no quirúrgica</span>
+        <span class="pill">Ácido hialurónico</span>
+        <span class="pill">Mesoterapia · vitaminas</span>
+        <span class="pill">Bioestimuladores</span>
+        <span class="pill">Hilos tensores y revitalizantes</span>
+      </div>
+      <div class="hero-cta reveal d4">
+        <a class="btn btn-ghost" href="https://www.instagram.com/dravalentinazamorano/" target="_blank" rel="noopener">Ver en Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FONASA ============ -->
+<section class="fonasa pad-y" id="fonasa" data-screen-label="Beneficios Fonasa">
+  <div class="glow"></div>
+  <div class="wrap fonasa-grid">
+    <div>
+      <span class="eyebrow reveal">Convenios</span>
+      <h2 class="h-lg reveal d1">Beneficios para<br />afiliados a <span class="gold-text">Fonasa</span></h2>
+      <p class="lead reveal d2">Queremos que todos puedan acceder a una atención dental de calidad. Por eso ofrecemos beneficios que cuidan tu bolsillo sin renunciar a la excelencia.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn btn-gold" href="https://wa.me/56947881666?text=Hola%2C+quiero+consultar+por+los+beneficios+Fonasa+en+Lux+Dental." target="_blank" rel="noopener">Consultar mi beneficio</a>
+      </div>
+    </div>
+    <div>
+      <div class="benefit reveal d1"><div class="big">$50.000</div><div><div class="t">De reembolso en prótesis removibles</div><div class="s">Hasta 2 prótesis al año para afiliados Fonasa.</div></div></div>
+      <div class="benefit reveal d2"><div class="big" style="font-size:clamp(26px,3vw,38px);line-height:1.1">Precio<br />preferente</div><div><div class="t">En implantes dentales</div><div class="s">Valores especiales para pacientes Fonasa.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section class="pad-y" id="equipo" data-screen-label="Equipo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Nuestro equipo</span>
+      <h2 class="h-lg">Especialistas que tratan personas,<br /><span class="gold-text serif-it">no solo dientes.</span></h2>
+    </div>
+    <div class="team-grid">
+      <article class="doc reveal d1">
+        <div class="frame portrait">
+          <span class="corner tl"></span><span class="corner br"></span>
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=900&q=80" alt="Dr. Felipe Méndez Salas" loading="lazy" style="width:100%;height:100%;object-fit:cover" />
+        </div>
+        <div>
+          <h3>Dr. Felipe Méndez Salas</h3>
+          <div class="role">Cirujano Dentista · Rehabilitación e Implantes</div>
+          <p>Dedicado a devolver función y estética con un enfoque cercano, digital y centrado en cada paciente.</p>
+          <div class="links">
+            <a href="https://www.doctoralia.cl/felipe-mendez-salas/dentista/santiago" target="_blank" rel="noopener">Perfil en Doctoralia ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="doc reveal d2">
+        <div class="frame portrait">
+          <span class="corner tl"></span><span class="corner br"></span>
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900&q=80" alt="Dra. Valentina Zamorano" loading="lazy" style="width:100%;height:100%;object-fit:cover" />
+        </div>
+        <div>
+          <h3>Dra. Valentina Zamorano</h3>
+          <div class="role">Odontóloga · Armonización Orofacial</div>
+          <p>Especialista en estética facial y diseño de sonrisa, combinando técnica y sensibilidad artística.</p>
+          <div class="links">
+            <a href="https://www.doctoralia.cl/valentina-zamorano/dentista/maipu" target="_blank" rel="noopener">Doctoralia ↗</a>
+            <a href="https://www.instagram.com/dravalentinazamorano/" target="_blank" rel="noopener">Instagram ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============ -->
+<section class="testi pad-y" id="testimonios" data-screen-label="Reseñas">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow center">Experiencias reales</span>
+      <h2 class="h-lg">Cientos de sonrisas <span class="gold-text serif-it">nos avalan</span></h2>
+      <div class="google-badge reveal d1">
+        <span class="gv">5.0</span>
+        <div style="text-align:left">
+          <div class="stars" style="font-size:15px">★★★★★</div>
+          <div class="mono muted" style="margin-top:3px">64 reseñas verificadas en Google</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-grid">
+      <a class="quote reveal d1" href="https://www.doctoralia.cl/felipe-mendez-salas/dentista/santiago" target="_blank" rel="noopener">
+        <div class="mark">”</div>
+        <div class="stars">★★★★★</div>
+        <p>Opiniones verificadas del <strong style="color:var(--ink);font-weight:400">Dr. Felipe Méndez</strong> en Doctoralia, la plataforma de reseñas médicas de pacientes reales.</p>
+        <div class="who"><span class="av">D</span><div><div class="n">Doctoralia</div><div class="src">Dr. Felipe Méndez ↗</div></div></div>
+      </a>
+      <a class="quote reveal d2" href="https://www.doctoralia.cl/valentina-zamorano/dentista/maipu" target="_blank" rel="noopener">
+        <div class="mark">”</div>
+        <div class="stars">★★★★★</div>
+        <p>Reseñas de armonización orofacial y odontología estética de la <strong style="color:var(--ink);font-weight:400">Dra. Valentina Zamorano.</strong></p>
+        <div class="who"><span class="av">D</span><div><div class="n">Doctoralia</div><div class="src">Dra. Valentina Zamorano ↗</div></div></div>
+      </a>
+      <a class="quote reveal d3" href="https://www.google.com/maps/dir/?api=1&destination=luxdental" target="_blank" rel="noopener">
+        <div class="mark">”</div>
+        <div class="stars">★★★★★</div>
+        <p>Una valoración de <strong style="color:var(--ink);font-weight:400">5,0 sobre 5</strong> en Google, construida sobre 64 reseñas de pacientes de Lux Dental.</p>
+        <div class="who"><span class="av">G</span><div><div class="n">Google</div><div class="src">Ver reseñas ↗</div></div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="pad-y" id="blog" data-screen-label="Blog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Blog informativo</span>
+      <h2 class="h-lg">Resuelve tus dudas <span class="gold-text serif-it">antes de venir</span></h2>
+    </div>
+    <div class="blog-grid">
+      <a class="post reveal d1" href="https://luxdental.cl/valor-implante-dental/" target="_blank" rel="noopener">
+        <div class="pimg frame"><img src="https://luxdental.cl/wp-content/uploads/2026/01/precio-implante-dental-santiago.webp" alt="Implante dental de titanio y corona" loading="lazy" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pbody">
+          <div class="kicker">Implantes · Precios</div>
+          <h3>¿Cuál es el valor de un implante dental en Santiago?</h3>
+          <p>Desglosamos los valores desde implantes unitarios hasta boca completa, con Fonasa y promociones.</p>
+          <span class="more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="post reveal d2" href="https://luxdental.cl/reembolso-fonasa-protesis-dental/" target="_blank" rel="noopener">
+        <div class="pimg frame"><img src="https://luxdental.cl/wp-content/uploads/2024/12/Beneficios-FONASA.jpg" alt="Beneficios Fonasa dental" loading="lazy" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pbody">
+          <div class="kicker">Fonasa · Prótesis</div>
+          <h3>Reembolso Fonasa en prótesis dental removible</h3>
+          <p>Prótesis acrílicas, Valplast y sobredentaduras: cómo obtener tu reembolso paso a paso.</p>
+          <span class="more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="post reveal d3" href="https://luxdental.cl/toxina-botulinica-en-santiago/" target="_blank" rel="noopener">
+        <div class="pimg frame"><img src="https://luxdental.cl/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-07-at-18.08.08.jpeg" alt="Toxina botúlica estética facial" loading="lazy" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pbody">
+          <div class="kicker">Armonización · Botox</div>
+          <h3>Toxina botulínica: cómo funciona y dónde aplicarla</h3>
+          <p>Suaviza arrugas sin perder tu expresión natural. Descubre cómo y dónde se aplica.</p>
+          <span class="more">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UBICACIÓN ============ -->
+<section class="pad-y" id="ubicacion" data-screen-label="Ubicación">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:clamp(32px,4vw,52px)">
+      <span class="eyebrow">Dónde estamos</span>
+      <h2 class="h-lg">Te esperamos en <span class="gold-text serif-it">Santiago Centro</span></h2>
+    </div>
+    <div class="loc-grid reveal d1">
+      <div class="loc-info">
+        <div class="row">
+          <div class="k">📍 Dirección</div>
+          <div class="v">Huérfanos 1373, oficina 908<br /><small>Santiago Centro · a pasos de Metro Santa Ana y Estación Moneda</small></div>
+        </div>
+        <div class="row">
+          <div class="k">🕐 Horarios</div>
+          <div class="v">Lunes a viernes · 10:00 – 18:00<br />Sábados · 10:00 – 15:00<small>Domingos y festivos: cerrado</small></div>
+        </div>
+        <div class="row">
+          <div class="k">✆ Contacto</div>
+          <div class="v">WhatsApp +56 9 4788 1666<small>luxdental.cl@gmail.com</small></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=luxdental" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn btn-ghost" href="https://wa.me/56947881666?text=Hola%2C+quiero+agendar+una+hora+en+Lux+Dental." target="_blank" rel="noopener">Agendar hora</a>
+        </div>
+      </div>
+      <div class="loc-map">
+        <iframe title="Mapa Lux Dental" src="https://maps.google.com/maps?q=Hu%C3%A9rfanos%201373%2C%20oficina%20908&t=m&z=16&output=embed&iwloc=near" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="mapveil"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final pad-y" data-screen-label="CTA Final">
+  <div class="glow"></div>
+  <div class="wrap">
+    <svg class="logo-mark reveal" viewBox="0 0 100 100" style="width:58px;height:58px"><use href="#luxmark-shape"></use></svg>
+    <span class="eyebrow center reveal d1">Tu nueva sonrisa empieza hoy</span>
+    <h2 class="h-xl reveal d2">Agenda tu <span class="gold-text serif-it">evaluación gratuita</span></h2>
+    <p class="lead reveal d3" style="text-align:center">Sin costo y sin compromiso. Conversemos sobre tu caso y diseñemos juntos el plan para tu sonrisa.</p>
+    <div class="hero-cta reveal d4">
+      <a class="btn btn-gold btn-lg" href="https://wa.me/56947881666?text=Hola%2C+quiero+agendar+una+evaluaci%C3%B3n+gratuita+en+Lux+Dental." target="_blank" rel="noopener">
+        Escríbenos por WhatsApp
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="Footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <a class="logo" href="#top">
+          <svg class="logo-mark" viewBox="0 0 100 100"><use href="#luxmark-shape"></use></svg>
+          <span class="logo-word"><span class="lux">LUX</span><span class="dental">DENTAL</span></span>
+        </a>
+        <p class="foot-tag">Clínica dental en Santiago Centro especializada en implantes, prótesis fijas, ortodoncia y estética facial. Atendemos Fonasa y particulares con un enfoque cercano, digital y accesible.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Especialidades</h4>
+        <a href="#especialidades">Implantes dentales</a>
+        <a href="#especialidades">Prótesis &amp; Valplast</a>
+        <a href="#especialidades">Diseño de sonrisa</a>
+        <a href="#especialidades">Ortodoncia</a>
+        <a href="#especialidades">Joyería dental</a>
+      </div>
+      <div class="foot-col">
+        <h4>Clínica</h4>
+        <a href="#armonizacion">Armonización orofacial</a>
+        <a href="#fonasa">Beneficios Fonasa</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#testimonios">Reseñas</a>
+        <a href="#blog">Blog</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/56947881666" target="_blank" rel="noopener">+56 9 4788 1666</a>
+        <a href="mailto:luxdental.cl@gmail.com">luxdental.cl@gmail.com</a>
+        <p>Huérfanos 1373, of. 908<br />Santiago Centro</p>
+        <p>Lun–Vie 10:00–18:00<br />Sáb 10:00–15:00</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Lux Dental · Clínica Dental y Estética · Santiago Centro</span>
+      <span>Atención particular y Fonasa</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ TWEAKS ============ -->
+<aside id="tweaks-panel" aria-label="Tweaks">
+  <header><span>Tweaks</span><button id="tw-close" aria-label="Cerrar">✕</button></header>
+  <div class="tw-body">
+    <section>
+      <h5>Tono de oro</h5>
+      <div class="tw-swatches" data-tw="goldHue">
+        <button data-v="46" style="background:hsl(46 52% 60%)" aria-label="Champán" title="Champán"></button>
+        <button data-v="41" style="background:hsl(41 48% 54%)" aria-label="Oro clásico" title="Oro clásico"></button>
+        <button data-v="32" style="background:hsl(32 50% 52%)" aria-label="Ámbar" title="Ámbar"></button>
+        <button data-v="18" style="background:hsl(18 48% 56%)" aria-label="Oro rosa" title="Oro rosa"></button>
+      </div>
+    </section>
+    <section>
+      <h5>Titular del hero</h5>
+      <div class="tw-radio" data-tw="headline">
+        <button data-v="vidas">Transformamos vidas</button>
+        <button data-v="lujo">Experiencia de lujo</button>
+        <button data-v="confianza">La seguridad de sonreír</button>
+      </div>
+    </section>
+    <section>
+      <div class="tw-row"><h5 style="margin:0">Giro del implante 3D</h5><span class="tw-val" id="tw-spin-val">1.0×</span></div>
+      <input class="tw-range" type="range" data-tw="spin" min="0" max="2.5" step="0.1" style="margin-top:12px" />
+    </section>
+    <section>
+      <div class="tw-row"><h5 style="margin:0">Grano de película</h5><button class="tw-switch" data-tw="grain" role="switch" aria-label="Grano"></button></div>
+    </section>
+  </div>
+</aside>
+
+<script src="https://unpkg.com/three@0.134.0/build/three.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://unpkg.com/three@0.134.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="js/scene3d.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function () {
+  var TWEAKS = /*EDITMODE-BEGIN*/{
+    "goldHue": 41,
+    "headline": "vidas",
+    "spin": 1,
+    "grain": true
+  }/*EDITMODE-END*/;
+  var panel = document.getElementById("tweaks-panel");
+  function persist(k, v) {
+    try { var o = {}; o[k] = v; window.parent.postMessage({ type: "__edit_mode_set_keys", edits: o }, "*"); } catch (e) {}
+  }
+  function apply(k, v, doPersist) {
+    TWEAKS[k] = v;
+    var A = window.LuxApply;
+    if (A) {
+      if (k === "goldHue") A.goldHue(v);
+      else if (k === "headline") A.headline(v);
+      else if (k === "spin") A.spin(v);
+      else if (k === "grain") A.grain(v);
+    }
+    reflect();
+    if (doPersist) persist(k, v);
+  }
+  function reflect() {
+    panel.querySelectorAll('[data-tw="goldHue"] button').forEach(function (b) { b.setAttribute("aria-checked", String(+b.dataset.v === +TWEAKS.goldHue)); });
+    panel.querySelectorAll('[data-tw="headline"] button').forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.v === TWEAKS.headline)); });
+    var sp = panel.querySelector('[data-tw="spin"]'); if (sp) { sp.value = TWEAKS.spin; var sv = document.getElementById("tw-spin-val"); if (sv) sv.textContent = Number(TWEAKS.spin).toFixed(1) + "\u00d7"; }
+    var g = panel.querySelector('[data-tw="grain"]'); if (g) g.setAttribute("aria-checked", String(!!TWEAKS.grain));
+  }
+  panel.querySelectorAll('[data-tw="goldHue"] button').forEach(function (b) { b.addEventListener("click", function () { apply("goldHue", +b.dataset.v, true); }); });
+  panel.querySelectorAll('[data-tw="headline"] button').forEach(function (b) { b.addEventListener("click", function () { apply("headline", b.dataset.v, true); }); });
+  var spin = panel.querySelector('[data-tw="spin"]');
+  spin.addEventListener("input", function () { apply("spin", +spin.value, false); });
+  spin.addEventListener("change", function () { persist("spin", +spin.value); });
+  panel.querySelector('[data-tw="grain"]').addEventListener("click", function () { apply("grain", !TWEAKS.grain, true); });
+  document.getElementById("tw-close").addEventListener("click", function () {
+    panel.classList.remove("open");
+    try { window.parent.postMessage({ type: "__edit_mode_dismissed" }, "*"); } catch (e) {}
+  });
+  // apply persisted/default values on load (no re-persist)
+  Object.keys(TWEAKS).forEach(function (k) { apply(k, TWEAKS[k], false); });
+  // host protocol — listener first, then announce availability
+  window.addEventListener("message", function (e) {
+    var d = e.data || {};
+    if (d.type === "__activate_edit_mode") panel.classList.add("open");
+    else if (d.type === "__deactivate_edit_mode") panel.classList.remove("open");
+  });
+  try { window.parent.postMessage({ type: "__edit_mode_available" }, "*"); } catch (e) {}
+})();
+</script>
+</body>
+</html>
